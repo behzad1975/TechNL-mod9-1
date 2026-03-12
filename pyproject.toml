@@ -1,0 +1,11 @@
+[project]
+name = "ai-cybersecurity-module-9"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.66.0",
+    "jupyterlab>=4.5.1",
+    "pandas>=2.3.3",
+]
